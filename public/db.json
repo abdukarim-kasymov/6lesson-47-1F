@@ -1,10 +1,45 @@
 {
-    "todos": [
-        {
-            "id": "123asd",
-            "title": "Сделать дз",
-            "description": "сделать дз используя React + Vite",
-            "completed": false
-        }
-    ]
+  "todos": [
+    {
+      "id": "123asd",
+      "title": "Сделать дз",
+      "description": "сделать дз используя React + Vite",
+      "completed": false
+    },
+    {
+      "title": "Сделать домашние дела ",
+      "description": "Сделать его сегодня.......",
+      "id": "fWMJYoCeZqM"
+    },
+    {
+      "title": "Сделать домашние дела ",
+      "description": "Сделать его сегодня.......",
+      "id": "pBh9FSRB1uc"
+    },
+    {
+      "title": "Сделать благие дела!",
+      "description": "Сделать сегодня благие дела!",
+      "completed": false,
+      "id": "LYvxQQMfkQ4"
+    },
+    {
+      "title": "Сделать благие дела!",
+      "description": "Сделать сегодня благие дела!",
+      "completed": false,
+      "id": "t-w77gBytUg"
+    },
+    {
+      "title": "asdasd",
+      "description": "dasdasd",
+      "completed": false,
+      "id": "cjafsCKr84A"
+    },
+    {
+      "title": "asdasd",
+      "description": "dasdasd",
+      "completed": false,
+      "id": "yKT0BXnJjks"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

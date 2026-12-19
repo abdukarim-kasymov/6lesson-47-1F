@@ -1,0 +1,44 @@
+.form{
+    border: 1px gold solid;
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    padding: 32px 24px;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.label{
+    font-family: 16px;
+    font-weight: 500;
+}
+
+.input{
+    background-color: transparent;
+    color: gold;
+    border: 1px gold solid;
+    width: 100%;
+    height: 44px;
+    padding: 0 12px;
+}
+
+.input:focus{
+    outline: none;
+}
+
+.btn{
+    padding: 0 24px;
+    border: 1px transparent solid;
+    height: 44px;
+    align-self: flex-end;
+    font-weight: 500;
+    background-color: gold;
+    transition: all 0.2s linear;
+    cursor: pointer;
+}
+
+.btn:hover{
+    background-color: black;
+    border: 1px gold solid;
+    color: gold;
+}
