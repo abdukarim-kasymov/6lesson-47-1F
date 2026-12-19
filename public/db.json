@@ -1,0 +1,10 @@
+{
+    "todos": [
+        {
+            "id": "123asd",
+            "title": "Сделать дз",
+            "description": "сделать дз используя React + Vite",
+            "completed": false
+        }
+    ]
+}
